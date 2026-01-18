@@ -5,4 +5,23 @@ node_modules/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
-/playwright/.auth/
+allure-report
+allure-results
+.env
+
+
+credentials.json
+token.json
+/results.xml
+/results.txt
+/test_final_*.json
+/test_final_*.log
+/images/report_screenshot.png
+/Utils/userData.json
+
+# Logs and outputs
+*.log
+test_output.*
+test_results.json
+/allure-results/
+/allure-report/
